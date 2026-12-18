@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f3e6c4"/></marker><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#0b231a" stroke="#f3e6c4" stroke-width="1.4"/></marker><marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="16" markerHeight="12" orient="auto"><path d="M1,5 L7,1 L13,5 L7,9 z" fill="#f3e6c4"/></marker></defs>
+<rect width="1600" height="900" fill="#0b231a"/>
+<text x="800.0" y="48" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="bold" fill="#e8b94a">Architektur – Schichten und Verantwortungen</text>
+<rect x="30" y="90" width="1540" height="170" rx="14" fill="none" stroke="#8cc8ff" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="50" y="118" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#8cc8ff" font-weight="bold">Präsentation (Godot-Nodes)</text>
+<rect x="50" y="132" width="360" height="110" rx="10" fill="#13304a" stroke="#8cc8ff" stroke-width="2"/>
+<text x="230.0" y="158" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#8cc8ff">Main (Router)</text>
+<line x1="58" y1="168" x2="402" y2="168" stroke="#8cc8ff" stroke-opacity="0.5"/>
+<text x="62" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Bildschirme, Overlays, Pause, Überblendung</text>
+<rect x="430" y="132" width="360" height="110" rx="10" fill="#13304a" stroke="#8cc8ff" stroke-width="2"/>
+<text x="610.0" y="158" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#8cc8ff">Screen / MenuScreen</text>
+<line x1="438" y1="168" x2="782" y2="168" stroke="#8cc8ff" stroke-opacity="0.5"/>
+<text x="442" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Hauptmenü, Einstellungen, Bestenliste …</text>
+<rect x="810" y="132" width="360" height="110" rx="10" fill="#13304a" stroke="#8cc8ff" stroke-width="2"/>
+<text x="990.0" y="158" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#8cc8ff">GameOverlay</text>
+<line x1="818" y1="168" x2="1162" y2="168" stroke="#8cc8ff" stroke-opacity="0.5"/>
+<text x="822" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Roulette-, Blackjack-, Slots-Overlay</text>
+<rect x="1190" y="132" width="360" height="110" rx="10" fill="#13304a" stroke="#8cc8ff" stroke-width="2"/>
+<text x="1370.0" y="158" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18.5" font-weight="bold" fill="#8cc8ff">Hud · TouchControls · Tutorial</text>
+<line x1="1198" y1="168" x2="1542" y2="168" stroke="#8cc8ff" stroke-opacity="0.5"/>
+<text x="1202" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Anzeige, Joystick, Hinweise</text>
+<rect x="30" y="300" width="1540" height="170" rx="14" fill="none" stroke="#ffcc66" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="50" y="328" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#ffcc66" font-weight="bold">Spielwelt (Godot-Nodes)</text>
+<rect x="50" y="342" width="360" height="110" rx="10" fill="#3a2a10" stroke="#ffcc66" stroke-width="2"/>
+<text x="230.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ffcc66">CasinoWorld</text>
+<line x1="58" y1="378" x2="402" y2="378" stroke="#ffcc66" stroke-opacity="0.5"/>
+<text x="62" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Map, Shader, Licht, Dekoration</text>
+<rect x="430" y="342" width="360" height="110" rx="10" fill="#3a2a10" stroke="#ffcc66" stroke-width="2"/>
+<text x="610.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ffcc66">Player</text>
+<line x1="438" y1="378" x2="782" y2="378" stroke="#ffcc66" stroke-opacity="0.5"/>
+<text x="442" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">CharacterBody2D, Kamera, Interaktion</text>
+<rect x="810" y="342" width="360" height="110" rx="10" fill="#3a2a10" stroke="#ffcc66" stroke-width="2"/>
+<text x="990.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ffcc66">Npc</text>
+<line x1="818" y1="378" x2="1162" y2="378" stroke="#ffcc66" stroke-opacity="0.5"/>
+<text x="822" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Dealer, Gäste mit Wegpunkten</text>
+<rect x="1190" y="342" width="360" height="110" rx="10" fill="#3a2a10" stroke="#ffcc66" stroke-width="2"/>
+<text x="1370.0" y="368" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ffcc66">TableStation</text>
+<line x1="1198" y1="378" x2="1542" y2="378" stroke="#ffcc66" stroke-opacity="0.5"/>
+<text x="1202" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Interaktionszone → open_station()</text>
+<rect x="30" y="510" width="1540" height="170" rx="14" fill="none" stroke="#ff8fa3" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="50" y="538" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#ff8fa3" font-weight="bold">Spiellogik (RefCounted, testbar)</text>
+<rect x="50" y="552" width="360" height="110" rx="10" fill="#3b1420" stroke="#ff8fa3" stroke-width="2"/>
+<text x="230.0" y="578" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ff8fa3">RouletteTable / RouletteRules</text>
+<line x1="58" y1="588" x2="402" y2="588" stroke="#ff8fa3" stroke-opacity="0.5"/>
+<text x="62" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">europäisch, 37 Fächer</text>
+<rect x="430" y="552" width="360" height="110" rx="10" fill="#3b1420" stroke="#ff8fa3" stroke-width="2"/>
+<text x="610.0" y="578" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ff8fa3">BlackjackGame / Shoe / Hand</text>
+<line x1="438" y1="588" x2="782" y2="588" stroke="#ff8fa3" stroke-opacity="0.5"/>
+<text x="442" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">S17, 3:2, Split, Double, Insurance</text>
+<rect x="810" y="552" width="360" height="110" rx="10" fill="#3b1420" stroke="#ff8fa3" stroke-width="2"/>
+<text x="990.0" y="578" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ff8fa3">SlotMachine</text>
+<line x1="818" y1="588" x2="1162" y2="588" stroke="#ff8fa3" stroke-opacity="0.5"/>
+<text x="822" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">3 Walzen, Gewinnplan</text>
+<rect x="1190" y="552" width="360" height="110" rx="10" fill="#3b1420" stroke="#ff8fa3" stroke-width="2"/>
+<text x="1370.0" y="578" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#ff8fa3">Leaderboard / PlayerProfile</text>
+<line x1="1198" y1="588" x2="1542" y2="588" stroke="#ff8fa3" stroke-opacity="0.5"/>
+<text x="1202" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Top 10, Rekorde</text>
+<rect x="30" y="720" width="1540" height="170" rx="14" fill="none" stroke="#7dd3a6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8,6"/>
+<text x="50" y="748" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#7dd3a6" font-weight="bold">Kern &amp; Plattform</text>
+<rect x="50" y="762" width="360" height="110" rx="10" fill="#123d2c" stroke="#7dd3a6" stroke-width="2"/>
+<text x="230.0" y="788" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#7dd3a6">Wallet / BetTicket</text>
+<line x1="58" y1="798" x2="402" y2="798" stroke="#7dd3a6" stroke-opacity="0.5"/>
+<text x="62" y="820" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">einzige Stelle für Geld</text>
+<rect x="430" y="762" width="360" height="110" rx="10" fill="#123d2c" stroke="#7dd3a6" stroke-width="2"/>
+<text x="610.0" y="788" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#7dd3a6">CasinoSession</text>
+<line x1="438" y1="798" x2="782" y2="798" stroke="#7dd3a6" stroke-opacity="0.5"/>
+<text x="442" y="820" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Run-Lebenszyklus</text>
+<rect x="810" y="762" width="360" height="110" rx="10" fill="#123d2c" stroke="#7dd3a6" stroke-width="2"/>
+<text x="990.0" y="788" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#7dd3a6">SaveManager → SaveBackend</text>
+<line x1="818" y1="798" x2="1162" y2="798" stroke="#7dd3a6" stroke-opacity="0.5"/>
+<text x="822" y="820" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Datei · localStorage · RAM</text>
+<rect x="1190" y="762" width="360" height="110" rx="10" fill="#123d2c" stroke="#7dd3a6" stroke-width="2"/>
+<text x="1370.0" y="788" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="19.0" font-weight="bold" fill="#7dd3a6">Autoloads Game / Audio</text>
+<line x1="1198" y1="798" x2="1542" y2="798" stroke="#7dd3a6" stroke-opacity="0.5"/>
+<text x="1202" y="820" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#f3e6c4">Speicherzeitpunkte, Musik, Busse</text>
+<line x1="800" y1="260" x2="800" y2="298" stroke="#f3e6c4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="800" y1="470" x2="800" y2="508" stroke="#f3e6c4" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="800" y1="680" x2="800" y2="718" stroke="#f3e6c4" stroke-width="2" marker-end="url(#arr)"/>
+<text x="830" y="288" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#e8b94a">Interaktion öffnet Overlay</text>
+<text x="830" y="498" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#e8b94a">Overlays beobachten Logik über Signale</text>
+<text x="830" y="708" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#e8b94a">Logik bucht nur über Wallet-Tickets</text>
+</svg>

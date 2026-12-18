@@ -1,0 +1,16 @@
+# Godot
+.godot/
+*.translation
+export_credentials.cfg
+
+# Unverpackte Builds (ausgeliefert werden die ZIPs/APK in builds/)
+builds/windows/
+builds/linux/
+builds/web/
+builds/android/
+*.apk.idsig
+
+# Testlaeufe / lokale Dateien
+tests/last_result.txt
+*.tmp
+.claude/settings.local.json

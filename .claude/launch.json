@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "casino-web",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8060", "--bind", "127.0.0.1", "-d", "builds/web"],
+      "port": 8060
+    }
+  ]
+}
